@@ -1,1 +1,11 @@
-theme: jekyll-theme-hacker
+# Подключение темы Hacker
+remote_theme: pages-themes/hacker@v0.2.0
+plugins:
+  - jekyll-remote-theme
+
+# Основные настройки вашего сайта
+title: Safonia
+description: РПГ с любовью ко времени
+
+# Показывать ли кнопки скачивания архива репозитория (true или false)
+show_downloads: false
